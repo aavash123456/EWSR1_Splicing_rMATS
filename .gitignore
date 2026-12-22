@@ -11,3 +11,8 @@ __pycache__/
 *.fa.fai
 *.gtf.gz
 .ipynb_checkpoints/
+logs/
+fastq/
+bam/
+rmats/
+reference/
