@@ -16,7 +16,7 @@ STAR_INDEX=$REF/star_GRCh38_v${GENCODE_RELEASE}_oh99
 # datasets; see README.md "Uniform reprocessing". Changing either invalidates
 # cross-dataset comparison of event counts.
 TRIM_LEN=100          # hard-trim every read to this length (shortest library is 100)
-SUBSAMPLE_PAIRS=17000000   # matched depth; floor is K562 kd at 17.2M pairs
+SUBSAMPLE_PAIRS=13000000   # matched depth; floor is FUS K562 control at 13.7M pairs
 SJDB_OVERHANG=99      # TRIM_LEN - 1
 
 MODULES_STAR="star/2.7.9a"

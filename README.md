@@ -85,6 +85,30 @@ Repeat for exclusion and EwS with validated model count; if A673-only, use --min
 
 Each completed run contains `SUCCESS.txt`, manifest, parameters, input source list, raw selected events, harmonized event data, QC table with denominators, event counts figure, separate non-Ewing and Ewing tables and figures, comparison tables and candidate classes, ΔPSI plot, gene sets and tested backgrounds. Optional GO and CLIP output when annotation supplied. Prioritize POLQ exon 25 and genes in DNA repair/RNA processing (CHEK2, ABL1, MAP4K2, KHSRP, FUBP1, CPSF6, as applicable); evaluate exact events and validate CLIP support and RT-PCR.
 
+## FET paralog specificity controls
+
+EWSR1, FUS and TAF15 are structurally similar, bind overlapping RNAs and are partly
+redundant. A splicing change after EWSR1 knockdown is only EWSR1-specific if the FUS and
+TAF15 knockdowns do not reproduce it. ENCODE has shRNA RNA-seq for all three in both K562
+and HepG2, each with its own matched non-targeting control, so the comparison runs through
+the same pipeline, cells and annotation.
+
+| Contrast | Cell | Series (KD / control) | Role |
+| --- | --- | --- | --- |
+| FUS_K562 | K562 | GSE88193 / GSE88016 | Paralog control |
+| FUS_HepG2 | HepG2 | GSE80942 / GSE80892 | Paralog control |
+| TAF15_K562 | K562 | GSE80910 / GSE80881 | Paralog control |
+| TAF15_HepG2 | HepG2 | GSE80952 / GSE80908 | Paralog control |
+
+These carry `group = fet_control` in `samples.tsv`. They are **not** EWSR1 perturbations and
+must never enter the conserved-signature discovery set; they are used only to ask whether a
+conserved event is reproduced by knocking down a different FET protein. An event that moves
+on FUS or TAF15 knockdown in the same cell is FET-family, not EWSR1-specific.
+
+Cell line and target for every series above were verified against the GEO sample records.
+The ENCODE EWSR1 control pairings already in `datasets.tsv` were checked the same way and
+match ENCODE's own designated controls.
+
 ## Additional candidate datasets (retrieved 2026-12-22; not yet downloaded or validated)
 
 Verified against the GEO and ENCODE records, not against the source papers. Wild-type-specific
