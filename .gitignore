@@ -1,0 +1,13 @@
+inputs/
+results_*/
+annotation/
+motifs_*/
+*.log
+__pycache__/
+*.pyc
+*.csv.xz
+*.bam
+*.fa
+*.fa.fai
+*.gtf.gz
+.ipynb_checkpoints/

@@ -1,0 +1,10 @@
+perturb_id	group	cell_model	study	geo	kd_srx	control_srx	primary	notes
+Perturb_7539	non_ewing	HEK293T	SRP273158	GSE154944	SRX10722101;SRX10722102;SRX10722103	SRX10722098;SRX10722099;SRX10722100	yes	Transformed; same study as A673; specific siEWSR1
+Perturb_7824	non_ewing	HeLa	SRP106906	GSE98836	SRX2798627;SRX2798628;SRX2798629;SRX2798630	SRX2798631;SRX2798632;SRX2798633	yes	Review distinct siRNAs and control identities at source; ideally analyze independently
+Perturb_8226	non_ewing	HepG2	SRP013565		SRX2244210;SRX2244211	SRX2244223;SRX2244224	yes	ENCODE; cancer-derived
+Perturb_10110	non_ewing	K562	SRP013565		SRX1738036;SRX1738037	SRX1738056;SRX1738057	yes	ENCODE; leukemia
+Perturb_551	ewing	A673	SRP273158	GSE154944	SRX8803221;SRX8803222	SRX8803217;SRX8803218	yes	3-prime wild-type-specific siEWSR1 verified in Ahmed and Schwartz 2021
+Perturb_5653	ewing	TC32	SRP117628	GSE103843	SRX3184873;SRX3184874	SRX3184871;SRX3184872	no	Provisional: study aims to target EWS-FLI1; require oligo and protein specificity verification
+Perturb_15107	ewing	primary_EwS_unverified	SRP169096		SRX5019478;SRX5019480	SRX5019479;SRX5019481	no	Unverified sample assignment and wild-type targeting; exclude until confirmed
+Perturb_550	fusion_benchmark	A673_fusion_KD	SRP273158	GSE154944	SRX8803219;SRX8803220	SRX8803217;SRX8803218	no	Fusion-specific siEF; shared scramble with Perturb_551
+Perturb_552	dual_benchmark	A673_dual_KD	SRP273158	GSE154944	SRX8803223;SRX8803224	SRX8803217;SRX8803218	no	Both wild-type EWSR1 and fusion depleted; shared scramble
